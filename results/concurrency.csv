@@ -1,0 +1,14 @@
+concurrency,logos_found,seconds,statuses
+1000,120,49.1,ConnectTimeout=803; OK=120; HTTP 403=44; NoLogo=19; ConnectError=7; HTTP 404=2; HTTP 401=1; HTTP 520=1; RemoteProtocolError=1; HTTP 406=1; HTTP 451=1
+900,226,51.0,ConnectTimeout=666; OK=226; HTTP 403=67; NoLogo=26; ConnectError=7; ReadTimeout=2; HTTP 401=1; RemoteProtocolError=1; HTTP 503=1; HTTP 429=1; HTTP 404=1; SSLError=1
+800,84,46.6,ConnectTimeout=808; OK=84; HTTP 403=48; ConnectError=32; NoLogo=19; ReadTimeout=4; HTTP 401=1; HTTP 406=1; HTTP 307=1; HTTP 503=1; HTTP 451=1
+700,272,57.5,ConnectTimeout=537; OK=272; HTTP 403=85; ConnectError=56; NoLogo=34; ReadTimeout=5; SSLCertVerificationError=3; HTTP 404=2; HTTP 401=1; HTTP 429=1; HTTP 406=1; HTTP 503=1; HTTP 500=1; SSLError=1
+600,294,57.1,ConnectTimeout=482; OK=294; HTTP 403=98; NoLogo=56; ConnectError=54; HTTP 404=3; ReadError=2; HTTP 503=2; ReadTimeout=2; SSLCertVerificationError=2; HTTP 401=1; HTTP 429=1; HTTP 406=1; HTTP 500=1; SSLError=1
+500,348,73.6,OK=348; ConnectTimeout=344; ConnectError=117; HTTP 403=113; NoLogo=51; HTTP 404=8; ReadTimeout=7; HTTP 503=2; ReadError=2; SSLCertVerificationError=2; HTTP 401=1; HTTP 307=1; HTTP 451=1; HTTP 500=1; SSLError=1; RemoteProtocolError=1
+400,547,75.6,OK=547; HTTP 403=143; ConnectTimeout=132; NoLogo=73; ConnectError=68; HTTP 404=11; ReadTimeout=7; HTTP 503=5; SSLCertVerificationError=4; SSLError=2; HTTP 401=1; HTTP 429=1; HTTP 520=1; HTTP 406=1; HTTP 307=1; HTTP 451=1; ReadError=1; HTTP 500=1
+300,493,82.4,OK=493; ConnectTimeout=199; HTTP 403=142; NoLogo=67; ConnectError=67; HTTP 404=10; ReadTimeout=9; HTTP 503=3; SSLCertVerificationError=2; HTTP 401=1; HTTP 429=1; HTTP 520=1; HTTP 406=1; HTTP 307=1; HTTP 451=1; HTTP 500=1; SSLError=1
+200,586,79.9,OK=586; HTTP 403=160; NoLogo=76; ConnectTimeout=68; ConnectError=67; HTTP 404=14; ReadTimeout=10; SSLCertVerificationError=7; HTTP 429=2; HTTP 503=2; SSLError=2; HTTP 401=1; HTTP 406=1; HTTP 307=1; HTTP 451=1; ReadError=1; HTTP 500=1
+100,607,81.8,OK=607; HTTP 403=162; NoLogo=84; ConnectError=69; ConnectTimeout=33; HTTP 404=13; ReadTimeout=11; SSLCertVerificationError=6; HTTP 503=5; HTTP 429=2; SSLError=2; HTTP 401=1; HTTP 406=1; HTTP 307=1; HTTP 451=1; ReadError=1; HTTP 500=1
+50,609,83.5,OK=609; HTTP 403=162; NoLogo=84; ConnectError=66; ConnectTimeout=35; HTTP 404=14; ReadTimeout=9; SSLCertVerificationError=6; HTTP 503=5; HTTP 429=2; SSLError=2; HTTP 401=1; HTTP 406=1; HTTP 307=1; HTTP 451=1; ReadError=1; HTTP 500=1
+10,609,219.2,OK=609; HTTP 403=162; NoLogo=84; ConnectError=66; ConnectTimeout=36; HTTP 404=13; ReadTimeout=10; SSLCertVerificationError=6; HTTP 503=4; HTTP 429=2; SSLError=2; HTTP 401=1; HTTP 406=1; HTTP 307=1; HTTP 451=1; ReadError=1; HTTP 500=1
+1,607,2034.7,OK=607; HTTP 403=162; NoLogo=84; ConnectError=65; ConnectTimeout=36; HTTP 404=14; ReadTimeout=11; SSLCertVerificationError=6; HTTP 503=5; HTTP 429=2; SSLError=2; HTTP 401=1; HTTP 406=1; HTTP 307=1; HTTP 451=1; ReadError=1; HTTP 500=1

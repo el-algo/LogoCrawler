@@ -7,7 +7,7 @@ let
 in pkgs.mkShell rec {
     name = "interview";
     shellHook = ''
-        source .bashrc
+        if [ -f .bashrc ]; then source .bashrc; fi
     '';
     buildInputs = (with pkgs; [
         bashInteractive
@@ -18,6 +18,9 @@ in pkgs.mkShell rec {
                 # be parsimonious with 3rd party dependencies; better to show off your own code than someone else's
                 ipython
                 nose
+                httpx
+                beautifulsoup4
+                matplotlib # only used by graph_concurrency.py
             ];
         })
     ]);
